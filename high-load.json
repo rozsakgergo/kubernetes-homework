@@ -1,0 +1,7 @@
+{
+    "data": {
+        "REQUEST_INTERVAL": "1",
+        "COMPUTE_DURATION": "10",
+        "CONCURRENT_REQUESTS": "10"
+    }
+}

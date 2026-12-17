@@ -1,0 +1,15 @@
+Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-x5pjw', 'result': 66148}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.03, 'hostname': 'python-backend-76d8ff487-6kqfg', 'result': 104708}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-zrfwr', 'result': 41482}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.03, 'hostname': 'python-backend-76d8ff487-zrfwr', 'result': 40241}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-zrfwr', 'result': 44018}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-6kqfg', 'result': 104195}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.01, 'hostname': 'python-backend-76d8ff487-x5pjw', 'result': 51614}Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-x5pjw', 'result': 51459}
+
+Response: {'calculation': 'prime numbers', 'execution_time': 10.01, 'hostname': 'python-backend-76d8ff487-pwsdf', 'result': 103326}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.02, 'hostname': 'python-backend-76d8ff487-zrfwr', 'result': 65066}Response: {'calculation': 'prime numbers', 'execution_time': 10.01, 'hostname': 'python-backend-76d8ff487-zrfwr', 'result': 65540}
+
+Response: {'calculation': 'prime numbers', 'execution_time': 10.0, 'hostname': 'python-backend-76d8ff487-rfm6j', 'result': 50756}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.01, 'hostname': 'python-backend-76d8ff487-rfm6j', 'result': 50771}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.02, 'hostname': 'python-backend-76d8ff487-rfm6j', 'result': 49569}
+Response: {'calculation': 'prime numbers', 'execution_time': 10.03, 'hostname': 'python-backend-76d8ff487-x5pjw', 'result': 49962}
