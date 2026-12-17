@@ -1,0 +1,34 @@
+python:
+  image:
+    repository: rozsakgergo/python-homework
+    tag: "1.0"
+  replicas: 2
+  servicePort: 8173
+  minReadySeconds: 15
+  resources:
+    requests: {cpu: "100m", memory: "128Mi"}
+    limits: {cpu: "500m", memory: "256Mi"}
+
+hpa:
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 50
+
+nginx:
+  image: nginx:stable-alpine
+  replicas: 1
+  service:
+    nodePort: 31739
+  resources:
+    requests: {cpu: "50m", memory: "64Mi"}
+    limits: {cpu: "250m", memory: "128Mi"}
+
+loadGenerator:
+  replicas: 1
+  config:
+    requestInterval: 1
+    computeDuration: 5
+    concurrentRequests: 3
+  resources:
+    requests: {cpu: "50m", memory: "64Mi"}
+    limits: {cpu: "200m", memory: "128Mi"}
