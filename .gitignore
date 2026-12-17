@@ -1,0 +1,53 @@
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+credentials.json
+.docker/
+.kube/
+kubeconfig
+kubeconfig.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tmp
+*.bak
+~$*
+
+# Generated Helm output
+/rendered.yaml
+/helm-output.yaml
+
+# Local logs
+*.log
