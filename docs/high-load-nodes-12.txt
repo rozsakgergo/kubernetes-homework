@@ -1,0 +1,4 @@
+NAME                   CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+azrs9p-control-plane   151m         1%       683Mi           8%          
+azrs9p-worker          1399m        11%      355Mi           4%          
+azrs9p-worker2         942m         7%       288Mi           3%          
