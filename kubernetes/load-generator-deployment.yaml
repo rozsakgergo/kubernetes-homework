@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: python-load-generator
-        image: rozsakgergo/python-homework:1.0
+        image: rozsakgergo/python-homework:2.0
         resources:
           requests:
             cpu: 50m
