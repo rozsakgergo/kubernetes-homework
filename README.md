@@ -1,6 +1,6 @@
 # Kétrétegű webalkalmazás Kubernetesben
 
-**Konténeralapú felhőplatformok tárgy**
+**A projekt a "Konténeralapú felhőplatformok" tárgyhoz készült.**
 
 ## 1. Az alkalmazás áttekintése
 
